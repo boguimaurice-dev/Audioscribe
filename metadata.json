@@ -1,0 +1,10 @@
+{
+  "name": "AudioScribe",
+  "description": "Une application de transcription audio intelligente avec synthèse IA, traduction multilingue, et exportation PDF sécurisée.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

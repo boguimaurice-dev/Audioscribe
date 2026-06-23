@@ -1,0 +1,41 @@
+{
+  "collections": {
+    "transcriptions": {
+      "fields": {
+        "userId": "string",
+        "title": "string",
+        "content": "string",
+        "summary": "string",
+        "language": "string",
+        "translations": "map",
+        "createdAt": "timestamp",
+        "updatedAt": "timestamp",
+        "status": "string",
+        "isSynced": "boolean"
+      },
+      "indexes": [
+        {
+          "fields": [
+            {
+              "fieldPath": "userId",
+              "order": "ASCENDING"
+            },
+            {
+              "fieldPath": "createdAt",
+              "order": "DESCENDING"
+            }
+          ]
+        }
+      ]
+    },
+    "notifications": {
+      "fields": {
+        "userId": "string",
+        "message": "string",
+        "type": "string",
+        "read": "boolean",
+        "createdAt": "timestamp"
+      }
+    }
+  }
+}

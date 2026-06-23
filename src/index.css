@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Georgia", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-primary: #7c3aed;
+  --color-brand-secondary: #00ff88;
+  --color-surface-950: #050505;
+  --color-surface-900: #0a0a0a;
+  --color-surface-800: #111111;
+  --color-surface-700: #1a1a1a;
+  --color-surface-600: #222222;
+  --color-surface-500: #333333;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-950 text-[#f2f2f2] font-sans antialiased h-full;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+
+  .editorial-text {
+    @apply font-serif font-light leading-relaxed text-[#aaa];
+  }
+
+  .editorial-heading {
+    @apply font-serif font-light italic text-[#ddd] border-l-4 border-brand-primary pl-6;
+  }
+}
+
